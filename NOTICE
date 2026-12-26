@@ -1,0 +1,37 @@
+Semiperimeter runs
+Copyright 2026 wzwzwz9394
+https://github.com/wzwzwz9394/semiperimeter-runs
+
+The new proof sources, verification tools and accompanying original
+documentation in this distribution are released under Apache-2.0.
+
+Problem sources
+The conjectures are attributed to Lai and Reinfeld. See the OEIS Foundation
+entries https://oeis.org/A063655, https://oeis.org/A385812 and
+https://oeis.org/A386525. Descriptive text and data from OEIS retain
+their CC BY-SA 4.0 terms (https://creativecommons.org/licenses/by-sa/4.0/).
+
+Formal statements
+Left to Solve, copyright 2026 Guillaume Baud and the Left to Solve
+contributors. The formal statement for A385812 was contributed by
+@stoyanov-x, and the one for A386525 by @jarrettbranch. Both are Apache-2.0.
+The original Lean files are preserved as reference text under verification/targets.
+See licenses/OpenMathAgents-NOTICE.txt for the original notice.
+https://github.com/lefttosolve2/open-math-agents/blob/5e425372612818831d8d644e6e1cb194b56f3072/statements/oeis-a385812.lean
+https://github.com/lefttosolve2/open-math-agents/blob/e968926c1fa1ed38b3777caa08125004b086b9e6/statements/oeis-a386525.lean
+
+Changes
+A385812/Specification.lean replaces the open theorem with a proposition.
+A385812.lean proves the three assertions. Bridge.lean adapts the A386525
+definition and target, changes imports, and supplies a proof. It reuses
+the three modules under A385812/ and proves the two run conventions equivalent.
+The three shared modules have identical contents in both original checks.
+
+External dependencies
+The affine product law is imported from the formalization of Brice Pouly's
+work (DOI 10.5281/zenodo.25210647), pinned to
+https://github.com/Vulkin-prog/affine-elliott-lean/tree/0ab1014590b54c25ad1ccee5bb29ad43281ac785
+The upstream modules are unmodified. The upstream Apache-2.0 license and
+attributions are preserved in licenses/AffineElliott LICENSE and
+licenses/AffineElliott NOTICE. Mathlib and other external libraries are
+fetched separately at the revisions in lake-manifest.json.

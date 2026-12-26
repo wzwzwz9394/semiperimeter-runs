@@ -1,0 +1,18 @@
+root OMA.S_oeis_a385812.main
+visited 260690 kernel declarations, 17807150 direct references
+unsafe declarations 0
+axioms #[propext, Classical.choice, Quot.sound]
+uses LR.of_separate
+uses LR.product_law
+uses AffineElliott.Registration.separate
+uses AffineElliott.separate_observations
+uses New.grh
+uses LR.nonsquare
+uses LR.density
+uses LR.runs
+uses LR.of_dyadLaw
+uses LR.dyadLaw_of_separate
+uses LR.box_of_dyadLaw
+uses LR.of_boxLaw
+uses AffineElliott.Observation.mean
+uses AffineElliott.joint

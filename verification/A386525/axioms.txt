@@ -1,0 +1,8 @@
+'New.grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineElliott.Registration.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LR.runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LR.box_of_dyadLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LR.dyadLaw_of_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a386525.runs_iff_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a386525.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a386525.main' depends on axioms: [propext, Classical.choice, Quot.sound]

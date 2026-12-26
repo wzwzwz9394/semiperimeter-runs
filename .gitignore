@@ -1,0 +1,9 @@
+.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+.DS_Store
+__pycache__/
+*.pyc
+/declarations*.tsv

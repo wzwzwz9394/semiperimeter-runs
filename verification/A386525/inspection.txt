@@ -1,0 +1,25 @@
+root OMA.S_oeis_a386525.main
+visited 260652 kernel declarations, 17804342 direct references
+unsafe declarations 0
+axioms #[propext, Classical.choice, Quot.sound]
+excludes OMA.S_oeis_a385812.main
+excludes OMA.solution
+excludes LR.of_separate
+excludes LR.density
+excludes LR.nonsquare
+excludes sorryAx
+uses OMA.S_oeis_a386525.semi
+uses OMA.S_oeis_a386525.runs_iff_blocks
+uses OMA.S_oeis_a386525.blocks
+uses OMA.S_oeis_a386525.product_law
+uses AffineElliott.Registration.separate
+uses AffineElliott.separate_observations
+uses New.grh
+uses LR.runs
+uses LR.partition_law
+uses LR.thin
+uses LR.bins
+uses LR.dyadLaw_of_separate
+uses LR.box_of_dyadLaw
+uses AffineElliott.Observation.mean
+uses AffineElliott.joint

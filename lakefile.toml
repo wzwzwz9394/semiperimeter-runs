@@ -1,0 +1,17 @@
+name = "A385812"
+version = "1.0.0"
+defaultTargets = ["A385812", "Bridge", "Audit437"]
+
+[[require]]
+name = "AffineElliott"
+git = "https://github.com/Vulkin-prog/affine-elliott-lean.git"
+rev = "0ab1014590b54c25ad1ccee5bb29ad43281ac785"
+
+[[lean_lib]]
+name = "A385812"
+
+[[lean_lib]]
+name = "Audit437"
+
+[[lean_lib]]
+name = "Bridge"
